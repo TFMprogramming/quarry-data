@@ -1,0 +1,791 @@
+[
+ {
+  "kind": "insider",
+  "cik": 1815442,
+  "ticker": "KYMR",
+  "date": "2026-11-30",
+  "value": 624999973,
+  "trades": [
+   {
+    "name": "Baker Bros. Advisors LP",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 4156414,
+    "value": 624999973
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 5981,
+  "ticker": "AVD",
+  "date": "2026-11-30",
+  "value": 34125,
+  "trades": [
+   {
+    "name": "Patrick E Gottschalk",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 45500,
+    "value": 34125
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 102109,
+  "ticker": "DCM",
+  "date": "2026-11-30",
+  "value": 44129,
+  "trades": [
+   {
+    "name": "Milton C Ault III",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 12579,
+    "value": 44129
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1799207,
+  "ticker": "AUNA",
+  "date": "2026-11-30",
+  "value": 34854,
+  "trades": [
+   {
+    "name": "Leon Jesus Zamora",
+    "role": "President",
+    "date": "2026-11-24",
+    "shares": 6400,
+    "value": 25090
+   },
+   {
+    "name": "Ursula Heredia",
+    "role": "CAO",
+    "date": "2026-11-23",
+    "shares": 2675,
+    "value": 9764
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1802883,
+  "ticker": "API",
+  "date": "2026-11-30",
+  "value": 259516,
+  "trades": [
+   {
+    "name": "Bin Zhao",
+    "role": "CEO",
+    "date": "2026-11-30",
+    "shares": 75873,
+    "value": 259516
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1544227,
+  "ticker": "TPST",
+  "date": "2026-11-30",
+  "value": 1000000,
+  "trades": [
+   {
+    "name": "Matthew Angel",
+    "role": "CEO",
+    "date": "2026-11-29",
+    "shares": 3683241,
+    "value": 1000000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1144879,
+  "ticker": "APLD",
+  "date": "2026-11-30",
+  "value": 968250,
+  "trades": [
+   {
+    "name": "Jason Gechen Zhang",
+    "role": "President",
+    "date": "2026-11-27",
+    "shares": 75000,
+    "value": 968250
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-11-30",
+  "value": 2000185,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-11-27",
+    "shares": 13400,
+    "value": 2000185
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1726173,
+  "ticker": "BH",
+  "date": "2026-11-30",
+  "value": 4289274,
+  "trades": [
+   {
+    "name": "Sardar Biglari,",
+    "role": "CEO",
+    "date": "2026-11-30",
+    "shares": 11570,
+    "value": 4289274
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1286613,
+  "ticker": "LINC",
+  "date": "2026-11-30",
+  "value": 318750,
+  "trades": [
+   {
+    "name": "James J Burke Jr",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 15000,
+    "value": 318750
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1746109,
+  "ticker": "BFC",
+  "date": "2026-11-30",
+  "value": 147474,
+  "trades": [
+   {
+    "name": "SriRaj Kantamneni",
+    "role": "Direktor",
+    "date": "2026-11-23",
+    "shares": 1000,
+    "value": 147474
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1899005,
+  "ticker": "BMR",
+  "date": "2026-11-30",
+  "value": 45000,
+  "trades": [
+   {
+    "name": "Tal Barnoach",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 50000,
+    "value": 45000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1747777,
+  "ticker": "OTF",
+  "date": "2026-11-30",
+  "value": 199301,
+  "trades": [
+   {
+    "name": "Jonathan Lamm,",
+    "role": "CFO",
+    "date": "2026-11-25",
+    "shares": 21350,
+    "value": 199301
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1715497,
+  "ticker": "BORR",
+  "date": "2026-11-30",
+  "value": 2087850,
+  "trades": [
+   {
+    "name": "Tor Olav Troim",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 500000,
+    "value": 2087850
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1986694,
+  "ticker": "BBCI",
+  "date": "2026-11-30",
+  "value": 212173,
+  "trades": [
+   {
+    "name": "See Yuen Loo",
+    "role": "CEO",
+    "date": "2026-11-27",
+    "shares": 87295,
+    "value": 212173
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1996862,
+  "ticker": "BG",
+  "date": "2026-11-30",
+  "value": 441850,
+  "trades": [
+   {
+    "name": "Christopher Mahoney",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 5000,
+    "value": 441850
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 63330,
+  "ticker": "MLP",
+  "date": "2026-11-30",
+  "value": 61410,
+  "trades": [
+   {
+    "name": "Stephen M Case",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 4500,
+    "value": 61410
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 820318,
+  "ticker": "COHR",
+  "date": "2026-11-30",
+  "value": 2201294,
+  "trades": [
+   {
+    "name": "Stephen G Pagliuca",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 11250,
+    "value": 2201294
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1873093,
+  "ticker": "GDTC",
+  "date": "2026-11-30",
+  "value": 104176,
+  "trades": [
+   {
+    "name": "Chee Kong Choo",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 120790,
+    "value": 104176
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1441236,
+  "ticker": "CLW",
+  "date": "2026-11-30",
+  "value": 30000,
+  "trades": [
+   {
+    "name": "Mathew D Passarello",
+    "role": "CFO",
+    "date": "2026-11-25",
+    "shares": 1785,
+    "value": 30000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2029118,
+  "ticker": "INR",
+  "date": "2026-11-30",
+  "value": 363388,
+  "trades": [
+   {
+    "name": "Steven Barrow Cobb",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 11500,
+    "value": 128189
+   },
+   {
+    "name": "Steven D Gray",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 21091,
+    "value": 235199
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1645460,
+  "ticker": "CUE",
+  "date": "2026-11-30",
+  "value": 99015,
+  "trades": [
+   {
+    "name": "Pasha Sarraf",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 13695,
+    "value": 99015
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1533998,
+  "ticker": "DRIO",
+  "date": "2026-11-30",
+  "value": 76755,
+  "trades": [
+   {
+    "name": "John R Palumbo",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 13052,
+    "value": 20423
+   },
+   {
+    "name": "Dennis M Mcgrath",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 9000,
+    "value": 16035
+   },
+   {
+    "name": "Dennis Matheis",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 25000,
+    "value": 40297
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1582961,
+  "ticker": "DOCN",
+  "date": "2026-11-30",
+  "value": 99461,
+  "trades": [
+   {
+    "name": "Warren Jenson",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 1410,
+    "value": 99461
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1551182,
+  "ticker": "ETN",
+  "date": "2026-11-30",
+  "value": 504256,
+  "trades": [
+   {
+    "name": "Andrea Trabacchin",
+    "role": "See Remarks below.",
+    "date": "2026-11-25",
+    "shares": 1650,
+    "value": 504256
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1489993,
+  "ticker": "MOBI",
+  "date": "2026-11-30",
+  "value": 139440,
+  "trades": [
+   {
+    "name": "Douglas T Ellison",
+    "role": "Vorstand",
+    "date": "2026-11-30",
+    "shares": 10000,
+    "value": 139440
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1276187,
+  "ticker": "ET",
+  "date": "2026-11-30",
+  "value": 18816000,
+  "trades": [
+   {
+    "name": "Kelcy L Warren",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 1000000,
+    "value": 18816000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1339005,
+  "ticker": "FEMY",
+  "date": "2026-11-30",
+  "value": 29288,
+  "trades": [
+   {
+    "name": "John Hunnewell Moorhead Jr",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 25152,
+    "value": 29288
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1288847,
+  "ticker": "FIVN",
+  "date": "2026-11-30",
+  "value": 1495022,
+  "trades": [
+   {
+    "name": "Amit Mathradas",
+    "role": "CEO",
+    "date": "2026-11-27",
+    "shares": 61957,
+    "value": 1495022
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1801834,
+  "ticker": "PRFX",
+  "date": "2026-11-30",
+  "value": 92300,
+  "trades": [
+   {
+    "name": "Ehud Geller",
+    "role": "Chairman",
+    "date": "2026-11-30",
+    "shares": 100000,
+    "value": 92300
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1504678,
+  "ticker": "LOOP",
+  "date": "2026-11-30",
+  "value": 3226569526,
+  "trades": [
+   {
+    "name": "Jeffrey Richart Geygan",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 16490000,
+    "value": 3226569526
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1526113,
+  "ticker": "GNL",
+  "date": "2026-11-30",
+  "value": 64990,
+  "trades": [
+   {
+    "name": "Michael J. U. Monahan",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 10000,
+    "value": 64990
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1782170,
+  "ticker": "RELY",
+  "date": "2026-11-30",
+  "value": 1089000,
+  "trades": [
+   {
+    "name": "Sebastian J Gunningham",
+    "role": "CEO",
+    "date": "2026-11-30",
+    "shares": 50000,
+    "value": 1089000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 18926,
+  "ticker": "LUMN",
+  "date": "2026-11-30",
+  "value": 105000,
+  "trades": [
+   {
+    "name": "John M Hinshaw",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 30000,
+    "value": 105000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 58361,
+  "ticker": "LEE",
+  "date": "2026-11-30",
+  "value": 188433,
+  "trades": [
+   {
+    "name": "David Henry Hoffmann",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 27511,
+    "value": 188433
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1547546,
+  "ticker": "LFT",
+  "date": "2026-11-30",
+  "value": 32639,
+  "trades": [
+   {
+    "name": "James Christopher Hunt",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 9498,
+    "value": 32639
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1507957,
+  "ticker": "IPWR",
+  "date": "2026-11-30",
+  "value": 59500,
+  "trades": [
+   {
+    "name": "David M Somo",
+    "role": "CEO",
+    "date": "2026-11-20",
+    "shares": 35000,
+    "value": 59500
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1626878,
+  "ticker": "XBIT",
+  "date": "2026-11-30",
+  "value": 87599,
+  "trades": [
+   {
+    "name": "Thomas Martin Kuendig",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 45904,
+    "value": 87599
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1783879,
+  "ticker": "HOOD",
+  "date": "2026-11-30",
+  "value": 14996970,
+  "trades": [
+   {
+    "name": "Meyer Malka",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 240500,
+    "value": 14996970
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1383414,
+  "ticker": "PNNT",
+  "date": "2026-11-30",
+  "value": 202882,
+  "trades": [
+   {
+    "name": "Arthur H Penn",
+    "role": "Chairman",
+    "date": "2026-11-27",
+    "shares": 70000,
+    "value": 202882
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1504619,
+  "ticker": "PFLT",
+  "date": "2026-11-30",
+  "value": 206936,
+  "trades": [
+   {
+    "name": "Arthur H Penn",
+    "role": "CEO",
+    "date": "2026-11-27",
+    "shares": 32000,
+    "value": 206936
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1826681,
+  "ticker": "PDYN",
+  "date": "2026-11-30",
+  "value": 27433,
+  "trades": [
+   {
+    "name": "Michael T. Young",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 12000,
+    "value": 27433
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1987240,
+  "ticker": "SHMD",
+  "date": "2026-11-30",
+  "value": 115277,
+  "trades": [
+   {
+    "name": "Ralf Speth",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 63689,
+    "value": 115277
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1035092,
+  "ticker": "SHBI",
+  "date": "2026-11-30",
+  "value": 32640,
+  "trades": [
+   {
+    "name": "Konrad Wayson",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 1500,
+    "value": 32640
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1494891,
+  "ticker": "SRTS",
+  "date": "2026-11-30",
+  "value": 89784,
+  "trades": [
+   {
+    "name": "Eric Sachetta",
+    "role": "Direktor",
+    "date": "2026-11-25",
+    "shares": 44272,
+    "value": 89784
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1522727,
+  "ticker": "USAC",
+  "date": "2026-11-30",
+  "value": 119900,
+  "trades": [
+   {
+    "name": "Bradford D. Whitehurst",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 5000,
+    "value": 119900
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1266806,
+  "ticker": "VANI",
+  "date": "2026-11-30",
+  "value": 28742,
+  "trades": [
+   {
+    "name": "Gregg Williams",
+    "role": "Direktor",
+    "date": "2026-11-27",
+    "shares": 21774,
+    "value": 28742
+   }
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1618732,
+  "date": "2026-11-30",
+  "headline": "Gewinn +131 % (Umsatz +15 %)",
+  "signals": [
+   "turnaround"
+  ]
+ }
+]
