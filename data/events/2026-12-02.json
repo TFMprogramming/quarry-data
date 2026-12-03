@@ -1,0 +1,580 @@
+[
+ {
+  "kind": "insider",
+  "cik": 1641489,
+  "ticker": "VTVT",
+  "date": "2026-12-02",
+  "value": 293440,
+  "trades": [
+   {
+    "name": "Baker Bros. Advisors LP",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 14657,
+    "value": 293440
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 843006,
+  "ticker": "ACCS",
+  "date": "2026-12-02",
+  "value": 45375,
+  "trades": [
+   {
+    "name": "Brian R Balbirnie",
+    "role": "CEO",
+    "date": "2026-11-30",
+    "shares": 12500,
+    "value": 45375
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-02",
+  "value": 1933167,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-01",
+    "shares": 13400,
+    "value": 1933167
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1625414,
+  "ticker": "BZUN",
+  "date": "2026-12-02",
+  "value": 39890,
+  "trades": [
+   {
+    "name": "Wenbin Qiu",
+    "role": "CEO",
+    "date": "2026-12-01",
+    "shares": 13500,
+    "value": 39890
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1069530,
+  "ticker": "FLNA",
+  "date": "2026-12-02",
+  "value": 74769,
+  "trades": [
+   {
+    "name": "Richard Barry",
+    "role": "CEO",
+    "date": "2026-11-30",
+    "shares": 90083,
+    "value": 74769
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2103519,
+  "ticker": "NONE",
+  "date": "2026-12-02",
+  "value": 70000,
+  "trades": [
+   {
+    "name": "Brett R. Bills",
+    "role": "Direktor",
+    "date": "2026-09-29",
+    "shares": 7000,
+    "value": 70000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1986694,
+  "ticker": "BBCI",
+  "date": "2026-12-02",
+  "value": 289550,
+  "trades": [
+   {
+    "name": "See Yuen Loo",
+    "role": "CEO",
+    "date": "2026-12-01",
+    "shares": 85000,
+    "value": 289550
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1162194,
+  "ticker": "LAB",
+  "date": "2026-12-02",
+  "value": 1327902,
+  "trades": [
+   {
+    "name": "Casdin Partners Master Fund, L.p.",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 60000,
+    "value": 1327902
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 63330,
+  "ticker": "MLP",
+  "date": "2026-12-02",
+  "value": 56000,
+  "trades": [
+   {
+    "name": "Stephen M Case",
+    "role": "Direktor",
+    "date": "2026-12-01",
+    "shares": 4000,
+    "value": 56000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1937073,
+  "ticker": "N/A",
+  "date": "2026-12-02",
+  "value": 120000,
+  "trades": [
+   {
+    "name": "William Nest",
+    "role": "President",
+    "date": "2026-11-05",
+    "shares": 11511,
+    "value": 120000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1841387,
+  "ticker": "CADL",
+  "date": "2026-12-02",
+  "value": 300000,
+  "trades": [
+   {
+    "name": "Paul B Manning",
+    "role": "Direktor",
+    "date": "2026-12-01",
+    "shares": 125000,
+    "value": 300000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1434728,
+  "ticker": "GWRS",
+  "date": "2026-12-02",
+  "value": 73416,
+  "trades": [
+   {
+    "name": "Andrew M. Cohn",
+    "role": "Direktor",
+    "date": "2023-07-13",
+    "shares": 5600,
+    "value": 73416
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1127371,
+  "ticker": "CWBC",
+  "date": "2026-12-02",
+  "value": 155675,
+  "trades": [
+   {
+    "name": "Jagroop Gill",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 6500,
+    "value": 155675
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 857855,
+  "ticker": "UCB",
+  "date": "2026-12-02",
+  "value": 53273,
+  "trades": [
+   {
+    "name": "Sally Pope Davis",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 1500,
+    "value": 53273
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 102037,
+  "ticker": "UVV",
+  "date": "2026-12-02",
+  "value": 330622,
+  "trades": [
+   {
+    "name": "Steven S. Diel",
+    "role": "See Remarks",
+    "date": "2026-11-30",
+    "shares": 10000,
+    "value": 330622
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1892492,
+  "ticker": "ORBS",
+  "date": "2026-12-02",
+  "value": 130347,
+  "trades": [
+   {
+    "name": "Thomas Jong Lee",
+    "role": "Direktor",
+    "date": "2026-12-01",
+    "shares": 178571,
+    "value": 101357
+   },
+   {
+    "name": "Kevin J O'Donnell",
+    "role": "CEO",
+    "date": "2026-12-02",
+    "shares": 50000,
+    "value": 28990
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1920453,
+  "ticker": "NONE",
+  "date": "2026-12-02",
+  "value": 250050,
+  "trades": [
+   {
+    "name": "Therese Icuss",
+    "role": "President",
+    "date": "2026-11-30",
+    "shares": 10219,
+    "value": 250050
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1157408,
+  "ticker": "LRN",
+  "date": "2026-12-02",
+  "value": 9707660,
+  "trades": [
+   {
+    "name": "Dylan G. Haggart",
+    "role": "Direktor",
+    "date": "2026-12-01",
+    "shares": 124911,
+    "value": 9707660
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1520006,
+  "ticker": "MTDR",
+  "date": "2026-12-02",
+  "value": 115066,
+  "trades": [
+   {
+    "name": "Joseph Wm Foran",
+    "role": "CEO",
+    "date": "2026-12-01",
+    "shares": 2270,
+    "value": 115066
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650132,
+  "ticker": "FCPT",
+  "date": "2026-12-02",
+  "value": 150001,
+  "trades": [
+   {
+    "name": "William H Lenehan",
+    "role": "CEO",
+    "date": "2026-12-02",
+    "shares": 6554,
+    "value": 150001
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1048268,
+  "ticker": "IESC",
+  "date": "2026-12-02",
+  "value": 485475,
+  "trades": [
+   {
+    "name": "John Louis Fouts",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 2500,
+    "value": 485475
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1309402,
+  "ticker": "GPRE",
+  "date": "2026-12-02",
+  "value": 105840,
+  "trades": [
+   {
+    "name": "Patrick Francis Sweeney",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 9000,
+    "value": 105840
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1907223,
+  "ticker": "GRML",
+  "date": "2026-12-02",
+  "value": 34480,
+  "trades": [
+   {
+    "name": "Jeff LeBlanc",
+    "role": "CFO",
+    "date": "2026-12-02",
+    "shares": 8000,
+    "value": 34480
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1547546,
+  "ticker": "LFT",
+  "date": "2026-12-02",
+  "value": 46048,
+  "trades": [
+   {
+    "name": "James Christopher Hunt",
+    "role": "Direktor",
+    "date": "2026-12-01",
+    "shares": 12150,
+    "value": 46048
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1626878,
+  "ticker": "XBIT",
+  "date": "2026-12-02",
+  "value": 116495,
+  "trades": [
+   {
+    "name": "Thomas Martin Kuendig",
+    "role": "Direktor",
+    "date": "2026-12-01",
+    "shares": 54096,
+    "value": 116495
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1504678,
+  "ticker": "LOOP",
+  "date": "2026-12-02",
+  "value": 41720,
+  "trades": [
+   {
+    "name": "Laurence G. Sellyn",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 350000,
+    "value": 41720
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1504619,
+  "ticker": "PFLT",
+  "date": "2026-12-02",
+  "value": 263548,
+  "trades": [
+   {
+    "name": "Arthur H Penn",
+    "role": "CEO",
+    "date": "2026-12-01",
+    "shares": 40000,
+    "value": 263548
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1383414,
+  "ticker": "PNNT",
+  "date": "2026-12-02",
+  "value": 412546,
+  "trades": [
+   {
+    "name": "Arthur H Penn",
+    "role": "Chairman",
+    "date": "2026-12-01",
+    "shares": 135000,
+    "value": 412546
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1425287,
+  "ticker": "WKHS",
+  "date": "2026-12-02",
+  "value": 44250,
+  "trades": [
+   {
+    "name": "Paul Timothy Savoie",
+    "role": "Direktor",
+    "date": "2026-12-01",
+    "shares": 16000,
+    "value": 44250
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1266806,
+  "ticker": "VANI",
+  "date": "2026-12-02",
+  "value": 286426,
+  "trades": [
+   {
+    "name": "Gregg Williams",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 212480,
+    "value": 286426
+   }
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 764478,
+  "date": "2026-12-02",
+  "headline": "Gewinn +152 % (Umsatz +6 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 794367,
+  "date": "2026-12-02",
+  "headline": "Gewinn +45 % (Umsatz −0 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 832988,
+  "date": "2026-12-02",
+  "headline": "Gewinn nach Verlusten",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1067294,
+  "date": "2026-12-02",
+  "headline": "Gewinn nach Verlusten",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1372612,
+  "date": "2026-12-02",
+  "headline": "Gewinn +153 % (Umsatz +11 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "acceleration",
+  "cik": 1589526,
+  "date": "2026-12-02",
+  "headline": "Umsatz +47 % (Vorquartal +30 %)",
+  "signals": [
+   "acceleration"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1613103,
+  "date": "2026-12-02",
+  "headline": "Gewinn nach Verlusten",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1660134,
+  "date": "2026-12-02",
+  "headline": "Gewinn +181 % (Umsatz +12 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1808997,
+  "date": "2026-12-02",
+  "headline": "Gewinn +208 % (Umsatz +8 %)",
+  "signals": [
+   "turnaround",
+   "margin"
+  ]
+ },
+ {
+  "kind": "margin",
+  "cik": 2063196,
+  "date": "2026-12-02",
+  "headline": "Bruttomarge 75 % (Vorjahr 58 %)",
+  "signals": [
+   "margin"
+  ]
+ }
+]
