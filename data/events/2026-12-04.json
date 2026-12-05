@@ -1,0 +1,446 @@
+[
+ {
+  "kind": "insider",
+  "cik": 102109,
+  "ticker": "DCM",
+  "date": "2026-12-04",
+  "value": 48911,
+  "trades": [
+   {
+    "name": "Milton C Ault III",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 13230,
+    "value": 48911
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1708035,
+  "ticker": "ECVT",
+  "date": "2026-12-04",
+  "value": 110089,
+  "trades": [
+   {
+    "name": "Donald L. Althoff",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 10080,
+    "value": 100165
+   },
+   {
+    "name": "Bryan K. Brown",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 1000,
+    "value": 9924
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-04",
+  "value": 1874025,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-03",
+    "shares": 13400,
+    "value": 1874025
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1468642,
+  "ticker": "AUGO",
+  "date": "2026-12-04",
+  "value": 67530,
+  "trades": [
+   {
+    "name": "Richmond Lee Fenn",
+    "role": "Direktor",
+    "date": "2026-11-30",
+    "shares": 1000,
+    "value": 67530
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1127371,
+  "ticker": "CWBC",
+  "date": "2026-12-04",
+  "value": 93450,
+  "trades": [
+   {
+    "name": "Robert Bartlein",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 4000,
+    "value": 93450
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1625414,
+  "ticker": "BZUN",
+  "date": "2026-12-04",
+  "value": 39834,
+  "trades": [
+   {
+    "name": "Wenbin Qiu",
+    "role": "CEO",
+    "date": "2026-12-03",
+    "shares": 13300,
+    "value": 39834
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1803914,
+  "ticker": "PLBY",
+  "date": "2026-12-04",
+  "value": 1604338,
+  "trades": [
+   {
+    "name": "Docler Holding S.a r.l.",
+    "role": "Direktor",
+    "date": "2026-12-04",
+    "shares": 1233000,
+    "value": 1604338
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1979330,
+  "ticker": "NBBK",
+  "date": "2026-12-04",
+  "value": 103600,
+  "trades": [
+   {
+    "name": "Joseph P Campanelli",
+    "role": "CEO",
+    "date": "2026-12-03",
+    "shares": 5000,
+    "value": 103600
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 63330,
+  "ticker": "MLP",
+  "date": "2026-12-04",
+  "value": 58280,
+  "trades": [
+   {
+    "name": "Stephen M Case",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 4000,
+    "value": 58280
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1034957,
+  "ticker": "CRESY",
+  "date": "2026-12-04",
+  "value": 56991,
+  "trades": [
+   {
+    "name": "Alejandro Gustavo Elsztain",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 67045,
+    "value": 56991
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1533615,
+  "ticker": "XRN",
+  "date": "2026-12-04",
+  "value": 1434521,
+  "trades": [
+   {
+    "name": "Mark Okey Decker Jr",
+    "role": "CEO",
+    "date": "2026-12-02",
+    "shares": 3000,
+    "value": 96551
+   },
+   {
+    "name": "Charles Fitzgerald",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 40125,
+    "value": 1304440
+   },
+   {
+    "name": "Matthew Fitzsimmons Whitlock",
+    "role": "Vorstand",
+    "date": "2026-12-04",
+    "shares": 1000,
+    "value": 33530
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1000228,
+  "ticker": "HSIC",
+  "date": "2026-12-04",
+  "value": 833130,
+  "trades": [
+   {
+    "name": "William K Daniel",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 10000,
+    "value": 833130
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 862831,
+  "ticker": "FISI",
+  "date": "2026-12-04",
+  "value": 37921,
+  "trades": [
+   {
+    "name": "Susan R Holliday",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 1000,
+    "value": 37921
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1294404,
+  "ticker": "SFUNY",
+  "date": "2026-12-04",
+  "value": 2834103,
+  "trades": [
+   {
+    "name": "Tianquan Mo",
+    "role": "Direktor",
+    "date": "2026-12-02",
+    "shares": 4608297,
+    "value": 2834103
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1979414,
+  "ticker": "NTHI",
+  "date": "2026-12-04",
+  "value": 187529,
+  "trades": [
+   {
+    "name": "Amir F Heshmatpour",
+    "role": "CEO",
+    "date": "2026-12-03",
+    "shares": 24000,
+    "value": 80921
+   },
+   {
+    "name": "Amir F Heshmatpour",
+    "role": "CEO",
+    "date": "2026-12-04",
+    "shares": 50720,
+    "value": 106608
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1999001,
+  "ticker": "FUN",
+  "date": "2026-12-04",
+  "value": 1841400,
+  "trades": [
+   {
+    "name": "Rehan Jaffer",
+    "role": "Direktor",
+    "date": "2026-12-04",
+    "shares": 155000,
+    "value": 1841400
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1711375,
+  "ticker": "LOMA",
+  "date": "2026-12-04",
+  "value": 31441167,
+  "trades": [
+   {
+    "name": "Marcos Marcelo Mindlin",
+    "role": "Direktor",
+    "date": "2026-12-04",
+    "shares": 346,
+    "value": 31441167
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1504619,
+  "ticker": "PFLT",
+  "date": "2026-12-04",
+  "value": 195741,
+  "trades": [
+   {
+    "name": "Arthur H Penn",
+    "role": "CEO",
+    "date": "2026-12-03",
+    "shares": 30000,
+    "value": 195741
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1383414,
+  "ticker": "PNNT",
+  "date": "2026-12-04",
+  "value": 208000,
+  "trades": [
+   {
+    "name": "Arthur H Penn",
+    "role": "Chairman",
+    "date": "2026-12-03",
+    "shares": 70000,
+    "value": 208000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1782170,
+  "ticker": "RELY",
+  "date": "2026-12-04",
+  "value": 99955,
+  "trades": [
+   {
+    "name": "Margaret Mary Smyth",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 4384,
+    "value": 99955
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2047235,
+  "ticker": "WSBK",
+  "date": "2026-12-04",
+  "value": 39066,
+  "trades": [
+   {
+    "name": "John Ingalls Snow III",
+    "role": "Direktor",
+    "date": "2026-12-04",
+    "shares": 2820,
+    "value": 39066
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1266806,
+  "ticker": "VANI",
+  "date": "2026-12-04",
+  "value": 250158,
+  "trades": [
+   {
+    "name": "Gregg Williams",
+    "role": "Direktor",
+    "date": "2026-12-03",
+    "shares": 184492,
+    "value": 250158
+   }
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 78239,
+  "date": "2026-12-04",
+  "headline": "Gewinn +1362 % (Umsatz −1 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 744187,
+  "date": "2026-12-04",
+  "headline": "Gewinn +66 % (Umsatz +7 %)",
+  "signals": [
+   "turnaround",
+   "margin"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1018840,
+  "date": "2026-12-04",
+  "headline": "Gewinn +45 % (Umsatz +11 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1261333,
+  "date": "2026-12-04",
+  "headline": "Gewinn +32 % (Umsatz +10 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1327688,
+  "date": "2026-12-04",
+  "headline": "Gewinn +167 % (Umsatz +27 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1393052,
+  "date": "2026-12-04",
+  "headline": "Gewinn +29 % (Umsatz +18 %)",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "acceleration",
+  "cik": 1640147,
+  "date": "2026-12-04",
+  "headline": "Umsatz +43 % (Vorquartal +35 %)",
+  "signals": [
+   "acceleration"
+  ]
+ }
+]
