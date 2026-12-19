@@ -1,0 +1,467 @@
+[
+ {
+  "kind": "insider",
+  "cik": 792966,
+  "ticker": "FMAO",
+  "date": "2026-12-18",
+  "value": 55838,
+  "trades": [
+   {
+    "name": "Gregory R Allen",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 1000,
+    "value": 30830
+   },
+   {
+    "name": "David P Vernon",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 808,
+    "value": 25008
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 744825,
+  "ticker": "AMS",
+  "date": "2026-12-18",
+  "value": 56293,
+  "trades": [
+   {
+    "name": "Raymond C Stachowiak",
+    "role": "Chairman",
+    "date": "2026-12-17",
+    "shares": 54269,
+    "value": 56293
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 102109,
+  "ticker": "DCM",
+  "date": "2026-12-18",
+  "value": 30076,
+  "trades": [
+   {
+    "name": "Milton C Ault III",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 7600,
+    "value": 30076
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1802883,
+  "ticker": "API",
+  "date": "2026-12-18",
+  "value": 115148,
+  "trades": [
+   {
+    "name": "Bin Zhao",
+    "role": "CEO",
+    "date": "2026-12-17",
+    "shares": 32207,
+    "value": 115148
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1865200,
+  "ticker": "ANGX",
+  "date": "2026-12-18",
+  "value": 2673754,
+  "trades": [
+   {
+    "name": "Steven I Sarowitz",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 622636,
+    "value": 2673754
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1368265,
+  "ticker": "CLNE",
+  "date": "2026-12-18",
+  "value": 85525,
+  "trades": [
+   {
+    "name": "Jason J. Armstrong",
+    "role": "CFO",
+    "date": "2026-12-18",
+    "shares": 10000,
+    "value": 11600
+   },
+   {
+    "name": "Barclay Corbus",
+    "role": "CEO",
+    "date": "2026-12-18",
+    "shares": 50000,
+    "value": 56977
+   },
+   {
+    "name": "Bartolomeo A. Frabotta",
+    "role": "COO",
+    "date": "2026-12-18",
+    "shares": 15000,
+    "value": 16948
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-18",
+  "value": 1674499,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-17",
+    "shares": 13400,
+    "value": 1674499
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1625414,
+  "ticker": "BZUN",
+  "date": "2026-12-18",
+  "value": 39591,
+  "trades": [
+   {
+    "name": "Wenbin Qiu",
+    "role": "CEO",
+    "date": "2026-12-17",
+    "shares": 12450,
+    "value": 39591
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1715497,
+  "ticker": "BORR",
+  "date": "2026-12-18",
+  "value": 415000,
+  "trades": [
+   {
+    "name": "Jehan Mawjee",
+    "role": "CAO",
+    "date": "2026-12-17",
+    "shares": 100000,
+    "value": 166000
+   },
+   {
+    "name": "Harvey Edward Snowling",
+    "role": "COO",
+    "date": "2026-12-17",
+    "shares": 150000,
+    "value": 249000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1986694,
+  "ticker": "BBCI",
+  "date": "2026-12-18",
+  "value": 665180,
+  "trades": [
+   {
+    "name": "See Yuen Loo",
+    "role": "CEO",
+    "date": "2026-12-18",
+    "shares": 204345,
+    "value": 665180
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 908311,
+  "ticker": "CMCT",
+  "date": "2026-12-18",
+  "value": 49137,
+  "trades": [
+   {
+    "name": "Richard S Ressler",
+    "role": "Direktor",
+    "date": "2026-12-16",
+    "shares": 3449,
+    "value": 16379
+   },
+   {
+    "name": "Avraham Shemesh",
+    "role": "Direktor",
+    "date": "2026-12-16",
+    "shares": 3449,
+    "value": 16379
+   },
+   {
+    "name": "Shaul Kuba",
+    "role": "Direktor",
+    "date": "2026-12-16",
+    "shares": 3449,
+    "value": 16379
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1708527,
+  "ticker": "ELUT",
+  "date": "2026-12-18",
+  "value": 392400,
+  "trades": [
+   {
+    "name": "Kevin Rakin",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 300000,
+    "value": 321000
+   },
+   {
+    "name": "Matthew Ferguson",
+    "role": "CFO",
+    "date": "2026-12-17",
+    "shares": 70000,
+    "value": 71400
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 887396,
+  "ticker": "EP",
+  "date": "2026-12-18",
+  "value": 73807,
+  "trades": [
+   {
+    "name": "Phil E Mulacek",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 25072,
+    "value": 73807
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1568194,
+  "ticker": "FSCO",
+  "date": "2026-12-18",
+  "value": 729119,
+  "trades": [
+   {
+    "name": "Michael C. Forman",
+    "role": "See Remarks",
+    "date": "2026-12-16",
+    "shares": 160599,
+    "value": 729119
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2065812,
+  "ticker": "FSSL",
+  "date": "2026-12-18",
+  "value": 39550,
+  "trades": [
+   {
+    "name": "Richard I Goldstein",
+    "role": "Direktor",
+    "date": "2026-12-16",
+    "shares": 3500,
+    "value": 39550
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1048268,
+  "ticker": "IESC",
+  "date": "2026-12-18",
+  "value": 444950,
+  "trades": [
+   {
+    "name": "John Louis Fouts",
+    "role": "Direktor",
+    "date": "2026-12-16",
+    "shares": 2500,
+    "value": 444950
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2042347,
+  "ticker": "SPTX",
+  "date": "2026-12-18",
+  "value": 799956,
+  "trades": [
+   {
+    "name": "Lana Gladstein",
+    "role": "Chefjurist",
+    "date": "2026-05-04",
+    "shares": 11111,
+    "value": 199998
+   },
+   {
+    "name": "Robert J. Hombach",
+    "role": "Direktor",
+    "date": "2026-05-04",
+    "shares": 13888,
+    "value": 249984
+   },
+   {
+    "name": "Sandra E Peterson",
+    "role": "Direktor",
+    "date": "2026-05-04",
+    "shares": 16666,
+    "value": 299988
+   },
+   {
+    "name": "Denice Torres",
+    "role": "Direktor",
+    "date": "2026-05-04",
+    "shares": 2777,
+    "value": 49986
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1973276,
+  "ticker": "LIS",
+  "date": "2026-12-18",
+  "value": 492000,
+  "trades": [
+   {
+    "name": "Jiang Yu",
+    "role": "CEO",
+    "date": "2026-12-17",
+    "shares": 41000,
+    "value": 246000
+   },
+   {
+    "name": "Christo Johannes Liebenberg",
+    "role": "President",
+    "date": "2026-12-17",
+    "shares": 41000,
+    "value": 246000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1551901,
+  "ticker": "SCM",
+  "date": "2026-12-18",
+  "value": 55800,
+  "trades": [
+   {
+    "name": "Robert T. Ladd",
+    "role": "CEO",
+    "date": "2026-12-16",
+    "shares": 10000,
+    "value": 55800
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1708259,
+  "ticker": "LX",
+  "date": "2026-12-18",
+  "value": 464429,
+  "trades": [
+   {
+    "name": "Wenjie Xiao",
+    "role": "CEO",
+    "date": "2026-12-17",
+    "shares": 497788,
+    "value": 464429
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1490349,
+  "ticker": "PFX",
+  "date": "2026-12-18",
+  "value": 196836,
+  "trades": [
+   {
+    "name": "David A Lorber",
+    "role": "CEO",
+    "date": "2026-12-18",
+    "shares": 4447,
+    "value": 196836
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1287032,
+  "ticker": "PSEC",
+  "date": "2026-12-18",
+  "value": 26750,
+  "trades": [
+   {
+    "name": "Eugene S Stark",
+    "role": "Direktor",
+    "date": "2026-12-16",
+    "shares": 25000,
+    "value": 26750
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1826667,
+  "ticker": "TLSI",
+  "date": "2026-12-18",
+  "value": 321500,
+  "trades": [
+   {
+    "name": "Michael P Stansky",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 150000,
+    "value": 321500
+   }
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 723125,
+  "date": "2026-12-18",
+  "headline": "Gewinn +801 % (Umsatz +366 %)",
+  "signals": [
+   "turnaround",
+   "margin"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1070235,
+  "date": "2026-12-18",
+  "headline": "Gewinn +39 % (Umsatz +15 %)",
+  "signals": [
+   "turnaround",
+   "margin"
+  ]
+ }
+]
