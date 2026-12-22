@@ -1,0 +1,517 @@
+[
+ {
+  "kind": "insider",
+  "cik": 1156041,
+  "ticker": "AGIG",
+  "date": "2026-12-21",
+  "value": 38386,
+  "trades": [
+   {
+    "name": "Robert J. Bailey",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 22912,
+    "value": 11986
+   },
+   {
+    "name": "Peter F. Longo",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 24604,
+    "value": 12500
+   },
+   {
+    "name": "Edward Oliver Gillespie",
+    "role": "CEO",
+    "date": "2026-12-18",
+    "shares": 25000,
+    "value": 13900
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1334933,
+  "ticker": "UEC",
+  "date": "2026-12-21",
+  "value": 100122,
+  "trades": [
+   {
+    "name": "Spencer Abraham",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 19000,
+    "value": 100122
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1802883,
+  "ticker": "API",
+  "date": "2026-12-21",
+  "value": 148601,
+  "trades": [
+   {
+    "name": "Bin Zhao",
+    "role": "CEO",
+    "date": "2026-12-21",
+    "shares": 39507,
+    "value": 148601
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1865200,
+  "ticker": "ANGX",
+  "date": "2026-12-21",
+  "value": 840318,
+  "trades": [
+   {
+    "name": "Steven I Sarowitz",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 188963,
+    "value": 840318
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-21",
+  "value": 1694361,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-18",
+    "shares": 13400,
+    "value": 1694361
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1108134,
+  "ticker": "BBT",
+  "date": "2026-12-21",
+  "value": 54055,
+  "trades": [
+   {
+    "name": "Eric S Rosengren",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 1000,
+    "value": 27075
+   },
+   {
+    "name": "Willard I Hill Jr",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 1000,
+    "value": 26980
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1551047,
+  "ticker": "BPRE",
+  "date": "2026-12-21",
+  "value": 2701356,
+  "trades": [
+   {
+    "name": "Ramin Kamfar",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 230000,
+    "value": 2701356
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 849395,
+  "ticker": "CRH",
+  "date": "2026-12-21",
+  "value": 5338543,
+  "trades": [
+   {
+    "name": "Peter J. Buckley",
+    "role": "See Remarks",
+    "date": "2026-12-17",
+    "shares": 62799,
+    "value": 5338543
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1261654,
+  "ticker": "UTI",
+  "date": "2026-12-21",
+  "value": 1692004,
+  "trades": [
+   {
+    "name": "Coliseum Capital Management, LLC",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 67163,
+    "value": 1692004
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2065812,
+  "ticker": "FSSL",
+  "date": "2026-12-21",
+  "value": 70250,
+  "trades": [
+   {
+    "name": "Gregory P Chandler",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 6250,
+    "value": 70250
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 908311,
+  "ticker": "CMCT",
+  "date": "2026-12-21",
+  "value": 67971,
+  "trades": [
+   {
+    "name": "Richard S Ressler",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 4639,
+    "value": 22657
+   },
+   {
+    "name": "Avraham Shemesh",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 4639,
+    "value": 22657
+   },
+   {
+    "name": "Shaul Kuba",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 4639,
+    "value": 22657
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1258602,
+  "ticker": "NNI",
+  "date": "2026-12-21",
+  "value": 171184264,
+  "trades": [
+   {
+    "name": "Michael S Dunlap",
+    "role": "Chairman",
+    "date": "2026-12-17",
+    "shares": 405814,
+    "value": 43874581
+   },
+   {
+    "name": "Michael S Dunlap",
+    "role": "Chairman",
+    "date": "2026-12-17",
+    "shares": 1177540,
+    "value": 127309683
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1529113,
+  "ticker": "XTIA",
+  "date": "2026-12-21",
+  "value": 99000,
+  "trades": [
+   {
+    "name": "Allan Thomas Evans",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 100000,
+    "value": 99000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1958777,
+  "ticker": "FBLG",
+  "date": "2026-12-21",
+  "value": 50570,
+  "trades": [
+   {
+    "name": "Hamid Khoja",
+    "role": "Vorstand",
+    "date": "2026-12-17",
+    "shares": 950570,
+    "value": 50570
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2020510,
+  "ticker": "N/A",
+  "date": "2026-12-21",
+  "value": 300090,
+  "trades": [
+   {
+    "name": "Brian Charles Gildea",
+    "role": "President",
+    "date": "2025-04-01",
+    "shares": 21841,
+    "value": 300090
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2041398,
+  "ticker": "N/A",
+  "date": "2026-12-21",
+  "value": 2500391,
+  "trades": [
+   {
+    "name": "Brian Charles Gildea",
+    "role": "President",
+    "date": "2025-04-01",
+    "shares": 153531,
+    "value": 2000507
+   },
+   {
+    "name": "Andrew Schardt",
+    "role": "President",
+    "date": "2025-08-01",
+    "shares": 34006,
+    "value": 499884
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2047692,
+  "ticker": "N/A",
+  "date": "2026-12-21",
+  "value": 400156,
+  "trades": [
+   {
+    "name": "Brian Charles Gildea",
+    "role": "President",
+    "date": "2025-06-02",
+    "shares": 31262,
+    "value": 400156
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1874315,
+  "ticker": "SATL",
+  "date": "2026-12-21",
+  "value": 43596,
+  "trades": [
+   {
+    "name": "Dustin Yoshio Greer",
+    "role": "CFO",
+    "date": "2026-12-17",
+    "shares": 20000,
+    "value": 43596
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2027232,
+  "ticker": "N/A",
+  "date": "2026-12-21",
+  "value": 200000,
+  "trades": [
+   {
+    "name": "Andrew Schardt",
+    "role": "President",
+    "date": "2026-04-08",
+    "shares": 19960,
+    "value": 200000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1803491,
+  "ticker": "N/A",
+  "date": "2026-12-21",
+  "value": 800005,
+  "trades": [
+   {
+    "name": "Andrew Schardt",
+    "role": "President",
+    "date": "2024-04-01",
+    "shares": 50601,
+    "value": 800005
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1564180,
+  "ticker": "KNOP",
+  "date": "2026-12-21",
+  "value": 50455300,
+  "trades": [
+   {
+    "name": "Trygve Seglem",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 4036424,
+    "value": 50455300
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1021860,
+  "ticker": "NOV",
+  "date": "2026-12-21",
+  "value": 103860,
+  "trades": [
+   {
+    "name": "Patricia B Melcher",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 6000,
+    "value": 103860
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 827054,
+  "ticker": "MCHP",
+  "date": "2026-12-21",
+  "value": 1977600,
+  "trades": [
+   {
+    "name": "Steve Sanghi",
+    "role": "CEO",
+    "date": "2026-12-18",
+    "shares": 31000,
+    "value": 1977600
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1495320,
+  "ticker": "VRA",
+  "date": "2026-12-21",
+  "value": 79150,
+  "trades": [
+   {
+    "name": "Andrew Meslow",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 15000,
+    "value": 79150
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1509261,
+  "ticker": "RZLT",
+  "date": "2026-12-21",
+  "value": 34992,
+  "trades": [
+   {
+    "name": "Brian Kenneth Roberts",
+    "role": "Vorstand",
+    "date": "2026-12-21",
+    "shares": 10000,
+    "value": 34992
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1530804,
+  "ticker": "TROX",
+  "date": "2026-12-21",
+  "value": 296735,
+  "trades": [
+   {
+    "name": "John Srivisal",
+    "role": "CFO",
+    "date": "2026-12-18",
+    "shares": 170000,
+    "value": 296735
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1266806,
+  "ticker": "VANI",
+  "date": "2026-12-21",
+  "value": 33551,
+  "trades": [
+   {
+    "name": "Gregg Williams",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 24188,
+    "value": 33551
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1819580,
+  "ticker": "YSG",
+  "date": "2026-12-21",
+  "value": 175883,
+  "trades": [
+   {
+    "name": "Donghao Yang",
+    "role": "CFO",
+    "date": "2026-12-18",
+    "shares": 1413280,
+    "value": 175883
+   }
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 740664,
+  "date": "2026-12-21",
+  "headline": "Gewinn nach Verlusten",
+  "signals": [
+   "turnaround"
+  ]
+ },
+ {
+  "kind": "acceleration",
+  "cik": 836690,
+  "date": "2026-12-21",
+  "headline": "Umsatz +55 % (Vorquartal +11 %)",
+  "signals": [
+   "acceleration"
+  ]
+ }
+]
