@@ -1,0 +1,477 @@
+[
+ {
+  "kind": "insider",
+  "cik": 1468748,
+  "ticker": "KOD",
+  "date": "2026-12-22",
+  "value": 163800000,
+  "trades": [
+   {
+    "name": "Baker Bros. Advisors LP",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 1300000,
+    "value": 163800000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 744825,
+  "ticker": "AMS",
+  "date": "2026-12-22",
+  "value": 50683,
+  "trades": [
+   {
+    "name": "Craig Kenji Tagawa",
+    "role": "CEO",
+    "date": "2026-12-22",
+    "shares": 10000,
+    "value": 10800
+   },
+   {
+    "name": "Raymond C Stachowiak",
+    "role": "Chairman",
+    "date": "2026-12-22",
+    "shares": 36722,
+    "value": 39883
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 102109,
+  "ticker": "DCM",
+  "date": "2026-12-22",
+  "value": 50454,
+  "trades": [
+   {
+    "name": "Milton C Ault III",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 12000,
+    "value": 50454
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1808997,
+  "ticker": "AOUT",
+  "date": "2026-12-22",
+  "value": 167400,
+  "trades": [
+   {
+    "name": "Gregory J. Gluchowski Jr.",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 10000,
+    "value": 167400
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-22",
+  "value": 1734632,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-21",
+    "shares": 13400,
+    "value": 1734632
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1482541,
+  "ticker": "BNC",
+  "date": "2026-12-22",
+  "value": 99974,
+  "trades": [
+   {
+    "name": "Anthony Scaramucci",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 36630,
+    "value": 99974
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1873951,
+  "ticker": "XZO",
+  "date": "2026-12-22",
+  "value": 453747,
+  "trades": [
+   {
+    "name": "Brook Armstrong Baker",
+    "role": "Chefjurist",
+    "date": "2026-12-18",
+    "shares": 10020,
+    "value": 139679
+   },
+   {
+    "name": "Suela Bulku",
+    "role": "CFO",
+    "date": "2026-12-18",
+    "shares": 10020,
+    "value": 139679
+   },
+   {
+    "name": "Kevin Andrew Mitchell",
+    "role": "President",
+    "date": "2026-12-18",
+    "shares": 12510,
+    "value": 174389
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2002660,
+  "ticker": "PSUS",
+  "date": "2026-12-22",
+  "value": 500016,
+  "trades": [
+   {
+    "name": "Evan Bakst",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 13580,
+    "value": 500016
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 731653,
+  "ticker": "UBCP",
+  "date": "2026-12-22",
+  "value": 155377,
+  "trades": [
+   {
+    "name": "Erin S Ball",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 950,
+    "value": 14012
+   },
+   {
+    "name": "Matthew Fredrick Branstetter",
+    "role": "COO",
+    "date": "2026-12-21",
+    "shares": 154,
+    "value": 2272
+   },
+   {
+    "name": "Jonathan Chase Clark",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 2171,
+    "value": 32022
+   },
+   {
+    "name": "Scott A Everson",
+    "role": "CEO",
+    "date": "2026-12-21",
+    "shares": 1659,
+    "value": 24470
+   },
+   {
+    "name": "Randall M Greenwood",
+    "role": "CFO",
+    "date": "2026-12-21",
+    "shares": 949,
+    "value": 13998
+   },
+   {
+    "name": "Gary W Glessner",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 3953,
+    "value": 58307
+   },
+   {
+    "name": "John M Hoopingarner",
+    "role": "COO",
+    "date": "2026-12-21",
+    "shares": 698,
+    "value": 10296
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1909747,
+  "ticker": "JUSH",
+  "date": "2026-12-22",
+  "value": 217908,
+  "trades": [
+   {
+    "name": "Louis Jon Barack",
+    "role": "President",
+    "date": "2026-12-21",
+    "shares": 60000,
+    "value": 16200
+   },
+   {
+    "name": "James Cacioppo",
+    "role": "CEO",
+    "date": "2026-12-22",
+    "shares": 675800,
+    "value": 175708
+   },
+   {
+    "name": "Michelle O Mosier",
+    "role": "CFO",
+    "date": "2026-12-21",
+    "shares": 100000,
+    "value": 26000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1520006,
+  "ticker": "MTDR",
+  "date": "2026-12-22",
+  "value": 29995,
+  "trades": [
+   {
+    "name": "Robert Gaines Baty",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 700,
+    "value": 29995
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1903382,
+  "ticker": "BHM",
+  "date": "2026-12-22",
+  "value": 54000,
+  "trades": [
+   {
+    "name": "Christopher J. Vohs",
+    "role": "CFO",
+    "date": "2026-12-18",
+    "shares": 2400,
+    "value": 54000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1715497,
+  "ticker": "BORR",
+  "date": "2026-12-22",
+  "value": 2499250,
+  "trades": [
+   {
+    "name": "Tor Olav Troim",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 500000,
+    "value": 2499250
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1499849,
+  "ticker": "LND",
+  "date": "2026-12-22",
+  "value": 69069,
+  "trades": [
+   {
+    "name": "Alejandro Gustavo Elsztain",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 9200,
+    "value": 26149
+   },
+   {
+    "name": "Alejandro Gustavo Elsztain",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 15189,
+    "value": 42920
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1495320,
+  "ticker": "VRA",
+  "date": "2026-12-22",
+  "value": 52167,
+  "trades": [
+   {
+    "name": "Ivan Brockman",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 10000,
+    "value": 52167
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1034957,
+  "ticker": "CRESY",
+  "date": "2026-12-22",
+  "value": 99567,
+  "trades": [
+   {
+    "name": "Alejandro Gustavo Elsztain",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 11700,
+    "value": 99567
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 908311,
+  "ticker": "CMCT",
+  "date": "2026-12-22",
+  "value": 7661796,
+  "trades": [
+   {
+    "name": "Richard S Ressler",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 438712,
+    "value": 2553932
+   },
+   {
+    "name": "Avraham Shemesh",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 438712,
+    "value": 2553932
+   },
+   {
+    "name": "Shaul Kuba",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 438712,
+    "value": 2553932
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1800315,
+  "ticker": "DMRA",
+  "date": "2026-12-22",
+  "value": 9999990,
+  "trades": [
+   {
+    "name": "Fairmount Funds Management LLC",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 333333,
+    "value": 9999990
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1357971,
+  "ticker": "ESOA",
+  "date": "2026-12-22",
+  "value": 28391,
+  "trades": [
+   {
+    "name": "Patrick J Farrell",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 3475,
+    "value": 28391
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1476765,
+  "ticker": "GBDC",
+  "date": "2026-12-22",
+  "value": 171000,
+  "trades": [
+   {
+    "name": "Anita J. Rival",
+    "role": "Direktor",
+    "date": "2026-12-18",
+    "shares": 15000,
+    "value": 171000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1000177,
+  "ticker": "NAT",
+  "date": "2026-12-22",
+  "value": 3490000,
+  "trades": [
+   {
+    "name": "Alexander Hansson",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 500000,
+    "value": 3490000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1879016,
+  "ticker": "IE",
+  "date": "2026-12-22",
+  "value": 66125,
+  "trades": [
+   {
+    "name": "Jordan Neeser",
+    "role": "CFO",
+    "date": "2026-12-18",
+    "shares": 11500,
+    "value": 66125
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1708259,
+  "ticker": "LX",
+  "date": "2026-12-22",
+  "value": 247250,
+  "trades": [
+   {
+    "name": "Wenjie Xiao",
+    "role": "CEO",
+    "date": "2026-12-21",
+    "shares": 250000,
+    "value": 247250
+   }
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1170010,
+  "date": "2026-12-22",
+  "headline": "Gewinn nach Verlusten",
+  "signals": [
+   "turnaround"
+  ]
+ }
+]
