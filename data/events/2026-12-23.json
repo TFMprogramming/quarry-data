@@ -1,0 +1,385 @@
+[
+ {
+  "kind": "insider",
+  "cik": 1802883,
+  "ticker": "API",
+  "date": "2026-12-23",
+  "value": 95182,
+  "trades": [
+   {
+    "name": "Bin Zhao",
+    "role": "CEO",
+    "date": "2026-12-23",
+    "shares": 23672,
+    "value": 95182
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-23",
+  "value": 1717108,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-22",
+    "shares": 13400,
+    "value": 1717108
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1551047,
+  "ticker": "BPRE",
+  "date": "2026-12-23",
+  "value": 2482806,
+  "trades": [
+   {
+    "name": "Ramin Kamfar",
+    "role": "Direktor",
+    "date": "2026-12-23",
+    "shares": 215000,
+    "value": 2482806
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1678660,
+  "ticker": "PRLD",
+  "date": "2026-12-23",
+  "value": 16000000,
+  "trades": [
+   {
+    "name": "David P Bonita",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 2000000,
+    "value": 8000000
+   },
+   {
+    "name": "Orbimed Advisors LLC",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 2000000,
+    "value": 8000000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1499849,
+  "ticker": "LND",
+  "date": "2026-12-23",
+  "value": 37796,
+  "trades": [
+   {
+    "name": "Alejandro Gustavo Elsztain",
+    "role": "Direktor",
+    "date": "2026-12-23",
+    "shares": 13381,
+    "value": 37796
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1909747,
+  "ticker": "JUSH",
+  "date": "2026-12-23",
+  "value": 123000,
+  "trades": [
+   {
+    "name": "James Cacioppo",
+    "role": "CEO",
+    "date": "2026-12-23",
+    "shares": 500000,
+    "value": 123000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1318484,
+  "ticker": "CTRN",
+  "date": "2026-12-23",
+  "value": 36300,
+  "trades": [
+   {
+    "name": "Margaret L Jenkins",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 1000,
+    "value": 36300
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1620393,
+  "ticker": "NXRT",
+  "date": "2026-12-23",
+  "value": 270089,
+  "trades": [
+   {
+    "name": "James D Dondero",
+    "role": "President",
+    "date": "2026-12-17",
+    "shares": 18411,
+    "value": 270089
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2058584,
+  "ticker": "DKI",
+  "date": "2026-12-23",
+  "value": 504000,
+  "trades": [
+   {
+    "name": "Zhifang Hong",
+    "role": "CEO",
+    "date": "2026-11-25",
+    "shares": 420000,
+    "value": 504000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1925309,
+  "ticker": "NONE",
+  "date": "2026-12-23",
+  "value": 71955165,
+  "trades": [
+   {
+    "name": "Hurley Doddy",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 1759,
+    "value": 50642
+   },
+   {
+    "name": "Richard A Higginbotham",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 1759,
+    "value": 50642
+   },
+   {
+    "name": "Ronald Tanemura",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 2639,
+    "value": 75977
+   },
+   {
+    "name": "Alan Waxman",
+    "role": "President",
+    "date": "2026-12-22",
+    "shares": 2491395,
+    "value": 71727262
+   },
+   {
+    "name": "Judy S Slotkin",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 1759,
+    "value": 50642
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1357971,
+  "ticker": "ESOA",
+  "date": "2026-12-23",
+  "value": 966001,
+  "trades": [
+   {
+    "name": "Marshall T Reynolds",
+    "role": "Direktor",
+    "date": "2026-12-21",
+    "shares": 100000,
+    "value": 865000
+   },
+   {
+    "name": "Douglas V Reynolds",
+    "role": "President",
+    "date": "2026-12-21",
+    "shares": 12300,
+    "value": 101001
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1958777,
+  "ticker": "FBLG",
+  "date": "2026-12-23",
+  "value": 157700,
+  "trades": [
+   {
+    "name": "Jon Slade Lewis",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 2851711,
+    "value": 157700
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1207179,
+  "ticker": "GLNG",
+  "date": "2026-12-23",
+  "value": 5197000,
+  "trades": [
+   {
+    "name": "Tor Olav Troim",
+    "role": "Direktor",
+    "date": "2026-12-22",
+    "shares": 100000,
+    "value": 4522000
+   },
+   {
+    "name": "Karl Fredrik Staubo",
+    "role": "CEO",
+    "date": "2026-12-22",
+    "shares": 15000,
+    "value": 675000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1799788,
+  "ticker": "GLSI",
+  "date": "2026-12-23",
+  "value": 999995,
+  "trades": [
+   {
+    "name": "Kenneth Hallock",
+    "role": "CEO",
+    "date": "2026-12-21",
+    "shares": 62305,
+    "value": 999995
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1046179,
+  "ticker": "TSM",
+  "date": "2026-12-23",
+  "value": 170550,
+  "trades": [
+   {
+    "name": "Kuo-Chin Hsu",
+    "role": "VP",
+    "date": "2026-12-21",
+    "shares": 300,
+    "value": 107700
+   },
+   {
+    "name": "Lipen Yuan",
+    "role": "VP",
+    "date": "2026-12-22",
+    "shares": 1000,
+    "value": 62850
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1815609,
+  "ticker": "PMPEX",
+  "date": "2026-12-23",
+  "value": 178206,
+  "trades": [
+   {
+    "name": "Sean Kearns",
+    "role": "Direktor",
+    "date": "2023-12-29",
+    "shares": 15553,
+    "value": 178206
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2027360,
+  "ticker": "RCT",
+  "date": "2026-12-23",
+  "value": 446121,
+  "trades": [
+   {
+    "name": "Hans Rudolf Kunz",
+    "role": "Direktor",
+    "date": "2026-12-10",
+    "shares": 13682,
+    "value": 47887
+   },
+   {
+    "name": "Nikolaus Beat Senn",
+    "role": "Direktor",
+    "date": "2026-12-10",
+    "shares": 113781,
+    "value": 398234
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1902314,
+  "ticker": "MPTI",
+  "date": "2026-12-23",
+  "value": 33490,
+  "trades": [
+   {
+    "name": "Robert V LaPenta Jr",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 500,
+    "value": 33490
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 718332,
+  "ticker": "RAVE",
+  "date": "2026-12-23",
+  "value": 112400,
+  "trades": [
+   {
+    "name": "Jay Rooney",
+    "role": "CFO",
+    "date": "2026-12-23",
+    "shares": 50000,
+    "value": 112400
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1819580,
+  "ticker": "YSG",
+  "date": "2026-12-23",
+  "value": 176872,
+  "trades": [
+   {
+    "name": "Donghao Yang",
+    "role": "CFO",
+    "date": "2026-12-22",
+    "shares": 1413280,
+    "value": 176872
+   }
+  ]
+ }
+]
