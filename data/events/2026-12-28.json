@@ -1,0 +1,323 @@
+[
+ {
+  "kind": "insider",
+  "cik": 102109,
+  "ticker": "DCM",
+  "date": "2026-12-28",
+  "value": 28942,
+  "trades": [
+   {
+    "name": "Milton C Ault III",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 6880,
+    "value": 28942
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1802883,
+  "ticker": "API",
+  "date": "2026-12-28",
+  "value": 130427,
+  "trades": [
+   {
+    "name": "Bin Zhao",
+    "role": "CEO",
+    "date": "2026-12-28",
+    "shares": 33038,
+    "value": 130427
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-28",
+  "value": 3402644,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-23",
+    "shares": 13400,
+    "value": 1681884
+   },
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-24",
+    "shares": 13400,
+    "value": 1720760
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1551047,
+  "ticker": "BPRE",
+  "date": "2026-12-28",
+  "value": 345246,
+  "trades": [
+   {
+    "name": "Ramin Kamfar",
+    "role": "Direktor",
+    "date": "2026-12-24",
+    "shares": 30000,
+    "value": 345246
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1986694,
+  "ticker": "BBCI",
+  "date": "2026-12-28",
+  "value": 435872,
+  "trades": [
+   {
+    "name": "See Yuen Loo",
+    "role": "CEO",
+    "date": "2026-12-24",
+    "shares": 114153,
+    "value": 435872
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1857475,
+  "ticker": "DOLE",
+  "date": "2026-12-28",
+  "value": 37400,
+  "trades": [
+   {
+    "name": "Rory Patrick Byrne",
+    "role": "CEO",
+    "date": "2026-12-22",
+    "shares": 895,
+    "value": 12000
+   },
+   {
+    "name": "Jacinta Frances Devine",
+    "role": "CFO",
+    "date": "2026-12-22",
+    "shares": 947,
+    "value": 12700
+   },
+   {
+    "name": "Carl Patrick McCann",
+    "role": "Chairman",
+    "date": "2026-12-22",
+    "shares": 947,
+    "value": 12700
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1261654,
+  "ticker": "UTI",
+  "date": "2026-12-28",
+  "value": 25243888,
+  "trades": [
+   {
+    "name": "Coliseum Capital Management, LLC",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 950613,
+    "value": 25243888
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1855485,
+  "ticker": "CLDI",
+  "date": "2026-12-28",
+  "value": 950000,
+  "trades": [
+   {
+    "name": "Scott Leftwich",
+    "role": "Direktor",
+    "date": "2026-12-23",
+    "shares": 526316,
+    "value": 500000
+   },
+   {
+    "name": "Eric E Poma",
+    "role": "CEO",
+    "date": "2026-12-23",
+    "shares": 157895,
+    "value": 150000
+   },
+   {
+    "name": "James A Schoeneck",
+    "role": "Direktor",
+    "date": "2026-12-23",
+    "shares": 315789,
+    "value": 300000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1533615,
+  "ticker": "XRN",
+  "date": "2026-12-28",
+  "value": 113962,
+  "trades": [
+   {
+    "name": "Philip L Hawkins",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 3000,
+    "value": 113962
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2023796,
+  "ticker": "FCHL",
+  "date": "2026-12-28",
+  "value": 83607,
+  "trades": [
+   {
+    "name": "Joyce Jue Hui Lee",
+    "role": "CEO",
+    "date": "2026-12-17",
+    "shares": 130000,
+    "value": 72800
+   },
+   {
+    "name": "Joyce Jue Hui Lee",
+    "role": "CEO",
+    "date": "2026-12-24",
+    "shares": 15979,
+    "value": 10807
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2055592,
+  "ticker": "GEMI",
+  "date": "2026-12-28",
+  "value": 1479328,
+  "trades": [
+   {
+    "name": "Winklevoss Capital Fund, LLC",
+    "role": "Direktor",
+    "date": "2026-12-23",
+    "shares": 1183462,
+    "value": 1479328
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1976685,
+  "ticker": "XIVYX",
+  "date": "2026-12-28",
+  "value": 170673,
+  "trades": [
+   {
+    "name": "Brian Stephen O'Neil",
+    "role": "Direktor",
+    "date": "2026-12-16",
+    "shares": 13471,
+    "value": 170673
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1708259,
+  "ticker": "LX",
+  "date": "2026-12-28",
+  "value": 176133,
+  "trades": [
+   {
+    "name": "Wenjie Xiao",
+    "role": "CEO",
+    "date": "2026-12-23",
+    "shares": 173449,
+    "value": 176133
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1755755,
+  "ticker": "NA",
+  "date": "2026-12-28",
+  "value": 650023,
+  "trades": [
+   {
+    "name": "Matt McGraner",
+    "role": "See Remarks",
+    "date": "2026-12-22",
+    "shares": 14085,
+    "value": 250009
+   },
+   {
+    "name": "Paul Richards",
+    "role": "See Remarks",
+    "date": "2026-12-22",
+    "shares": 22536,
+    "value": 400014
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1514281,
+  "ticker": "MITT",
+  "date": "2026-12-28",
+  "value": 792756,
+  "trades": [
+   {
+    "name": "Nicholas P Smith",
+    "role": "Vorstand",
+    "date": "2026-12-24",
+    "shares": 183000,
+    "value": 792756
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1046179,
+  "ticker": "TSM",
+  "date": "2026-12-28",
+  "value": 64460,
+  "trades": [
+   {
+    "name": "Lipen Yuan",
+    "role": "VP",
+    "date": "2026-12-23",
+    "shares": 1000,
+    "value": 64460
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1819580,
+  "ticker": "YSG",
+  "date": "2026-12-28",
+  "value": 132990,
+  "trades": [
+   {
+    "name": "Donghao Yang",
+    "role": "CFO",
+    "date": "2026-12-24",
+    "shares": 1059960,
+    "value": 132990
+   }
+  ]
+ }
+]
