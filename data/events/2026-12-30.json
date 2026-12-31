@@ -1,0 +1,362 @@
+[
+ {
+  "kind": "insider",
+  "cik": 1659494,
+  "ticker": "COE",
+  "date": "2026-12-30",
+  "value": 129794,
+  "trades": [
+   {
+    "name": "Jack Jiajia Huang",
+    "role": "CEO",
+    "date": "2026-12-23",
+    "shares": 13740,
+    "value": 129794
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1815442,
+  "ticker": "KYMR",
+  "date": "2026-12-30",
+  "value": 19999863,
+  "trades": [
+   {
+    "name": "Baker Bros. Advisors LP",
+    "role": "Direktor",
+    "date": "2026-12-29",
+    "shares": 131460,
+    "value": 19999863
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2011498,
+  "ticker": "NONE",
+  "date": "2026-12-30",
+  "value": 56880,
+  "trades": [
+   {
+    "name": "Wynne Richards Comer",
+    "role": "Direktor",
+    "date": "2026-12-29",
+    "shares": 1634,
+    "value": 37920
+   },
+   {
+    "name": "Taylor Boswell",
+    "role": "CEO",
+    "date": "2026-12-29",
+    "shares": 817,
+    "value": 18960
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1802883,
+  "ticker": "API",
+  "date": "2026-12-30",
+  "value": 155499,
+  "trades": [
+   {
+    "name": "Bin Zhao",
+    "role": "CEO",
+    "date": "2026-12-30",
+    "shares": 39555,
+    "value": 155499
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1848416,
+  "ticker": "VRNO",
+  "date": "2026-12-30",
+  "value": 1285000,
+  "trades": [
+   {
+    "name": "George Peter Archos",
+    "role": "CEO",
+    "date": "2026-12-29",
+    "shares": 700000,
+    "value": 1285000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-30",
+  "value": 1717733,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-29",
+    "shares": 13400,
+    "value": 1717733
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 926423,
+  "ticker": "MIND",
+  "date": "2026-12-30",
+  "value": 31851,
+  "trades": [
+   {
+    "name": "Peter H Blum",
+    "role": "Direktor",
+    "date": "2026-12-29",
+    "shares": 8471,
+    "value": 31851
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1930054,
+  "ticker": "NONE",
+  "date": "2026-12-30",
+  "value": 236000,
+  "trades": [
+   {
+    "name": "Christopher J. James",
+    "role": "Chairperson",
+    "date": "2026-12-29",
+    "shares": 2147,
+    "value": 89500
+   },
+   {
+    "name": "Thomas M Morrison",
+    "role": "President",
+    "date": "2026-12-29",
+    "shares": 84,
+    "value": 3500
+   },
+   {
+    "name": "Joan Solotar",
+    "role": "Direktor",
+    "date": "2026-12-29",
+    "shares": 3430,
+    "value": 143000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1715497,
+  "ticker": "BORR",
+  "date": "2026-12-30",
+  "value": 18200000,
+  "trades": [
+   {
+    "name": "Tor Olav Troim",
+    "role": "Direktor",
+    "date": "2026-12-30",
+    "shares": 4000000,
+    "value": 18200000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1411342,
+  "ticker": "EFC",
+  "date": "2026-12-30",
+  "value": 115973,
+  "trades": [
+   {
+    "name": "Laurence Penn",
+    "role": "CEO",
+    "date": "2026-12-29",
+    "shares": 10000,
+    "value": 115973
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 40417,
+  "ticker": "GAM",
+  "date": "2026-12-30",
+  "value": 27482,
+  "trades": [
+   {
+    "name": "Jeffrey W Priest",
+    "role": "CEO",
+    "date": "2026-12-30",
+    "shares": 500,
+    "value": 27482
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 825202,
+  "ticker": "FUND",
+  "date": "2026-12-30",
+  "value": 4808174,
+  "trades": [
+   {
+    "name": "W Whitney George",
+    "role": "Direktor",
+    "date": "2026-12-29",
+    "shares": 563018,
+    "value": 4808174
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1030469,
+  "ticker": "OFG",
+  "date": "2026-12-30",
+  "value": 79574,
+  "trades": [
+   {
+    "name": "Rodriguez Roberto Garcia",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 1842,
+    "value": 79574
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1944558,
+  "ticker": "VTS",
+  "date": "2026-12-30",
+  "value": 131700,
+  "trades": [
+   {
+    "name": "James P Henderson",
+    "role": "CFO",
+    "date": "2026-12-30",
+    "shares": 10000,
+    "value": 131700
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1081745,
+  "ticker": "INLX",
+  "date": "2026-12-30",
+  "value": 30000,
+  "trades": [
+   {
+    "name": "Paul Seid",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 10000,
+    "value": 30000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1708259,
+  "ticker": "LX",
+  "date": "2026-12-30",
+  "value": 149744,
+  "trades": [
+   {
+    "name": "Wenjie Xiao",
+    "role": "CEO",
+    "date": "2026-12-29",
+    "shares": 150370,
+    "value": 149744
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1867714,
+  "ticker": "MONIX",
+  "date": "2026-12-30",
+  "value": 55275,
+  "trades": [
+   {
+    "name": "Ali Meli",
+    "role": "CEO",
+    "date": "2026-12-29",
+    "shares": 5500,
+    "value": 55275
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 874238,
+  "ticker": "STRL",
+  "date": "2026-12-30",
+  "value": 296607,
+  "trades": [
+   {
+    "name": "B Andrew Rose",
+    "role": "Direktor",
+    "date": "2026-12-23",
+    "shares": 1000,
+    "value": 296607
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2100848,
+  "ticker": "VRSA",
+  "date": "2026-12-30",
+  "value": 27950,
+  "trades": [
+   {
+    "name": "David Roy Taylor",
+    "role": "See Remarks",
+    "date": "2026-12-29",
+    "shares": 1000,
+    "value": 27950
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1819580,
+  "ticker": "YSG",
+  "date": "2026-12-30",
+  "value": 184645,
+  "trades": [
+   {
+    "name": "Donghao Yang",
+    "role": "CFO",
+    "date": "2026-12-29",
+    "shares": 1413280,
+    "value": 184645
+   }
+  ]
+ },
+ {
+  "kind": "acceleration",
+  "cik": 924383,
+  "date": "2026-12-30",
+  "headline": "Umsatz +26 % (Vorquartal −26 %)",
+  "signals": [
+   "acceleration",
+   "margin"
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 1515139,
+  "date": "2026-12-30",
+  "headline": "Gewinn nach Verlusten",
+  "signals": [
+   "turnaround"
+  ]
+ }
+]

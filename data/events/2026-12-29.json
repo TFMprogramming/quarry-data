@@ -1,0 +1,156 @@
+[
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-29",
+  "value": 1709446,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-28",
+    "shares": 13400,
+    "value": 1709446
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 926423,
+  "ticker": "MIND",
+  "date": "2026-12-29",
+  "value": 76000,
+  "trades": [
+   {
+    "name": "Peter H Blum",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 20000,
+    "value": 76000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1702750,
+  "ticker": "BY",
+  "date": "2026-12-29",
+  "value": 112395,
+  "trades": [
+   {
+    "name": "Douglas D Howe",
+    "role": "President",
+    "date": "2026-11-23",
+    "shares": 3000,
+    "value": 112395
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2044950,
+  "ticker": "BBTX",
+  "date": "2026-12-29",
+  "value": 1275950,
+  "trades": [
+   {
+    "name": "Ra Capital Management, L.p.",
+    "role": "Direktor",
+    "date": "2026-12-29",
+    "shares": 86097,
+    "value": 1275950
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1653242,
+  "ticker": "NTB",
+  "date": "2026-12-29",
+  "value": 92991,
+  "trades": [
+   {
+    "name": "Mark T Lynch",
+    "role": "Direktor",
+    "date": "2026-12-17",
+    "shares": 1818,
+    "value": 92991
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1551047,
+  "ticker": "BPRE",
+  "date": "2026-12-29",
+  "value": 872828,
+  "trades": [
+   {
+    "name": "Ramin Kamfar",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 75000,
+    "value": 872828
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1376339,
+  "ticker": "MDXG",
+  "date": "2026-12-29",
+  "value": 958371,
+  "trades": [
+   {
+    "name": "Joseph H Capper",
+    "role": "CEO",
+    "date": "2026-12-24",
+    "shares": 286500,
+    "value": 958371
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1514281,
+  "ticker": "MITT",
+  "date": "2026-12-29",
+  "value": 448000,
+  "trades": [
+   {
+    "name": "Thomas Durkin",
+    "role": "CEO",
+    "date": "2026-12-29",
+    "shares": 100000,
+    "value": 448000
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2029138,
+  "ticker": "SAGT",
+  "date": "2026-12-29",
+  "value": 5775000,
+  "trades": [
+   {
+    "name": "Chen Lok Ng",
+    "role": "CEO",
+    "date": "2026-12-24",
+    "shares": 3850000,
+    "value": 5775000
+   }
+  ]
+ },
+ {
+  "kind": "turnaround",
+  "cik": 40570,
+  "date": "2026-12-29",
+  "headline": "Gewinn nach Verlusten",
+  "signals": [
+   "turnaround",
+   "margin"
+  ]
+ }
+]
