@@ -1,0 +1,169 @@
+[
+ {
+  "kind": "insider",
+  "cik": 2020932,
+  "ticker": "AGMB",
+  "date": "2026-12-31",
+  "value": 25500,
+  "trades": [
+   {
+    "name": "David R Epstein",
+    "role": "Direktor",
+    "date": "2026-12-28",
+    "shares": 5000,
+    "value": 25500
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1698514,
+  "ticker": "NESR",
+  "date": "2026-12-31",
+  "value": 10126325,
+  "trades": [
+   {
+    "name": "Yousif Mohammed Ali Nasser Al-Nowais",
+    "role": "Direktor",
+    "date": "2026-12-30",
+    "shares": 468453,
+    "value": 10126325
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1650372,
+  "ticker": "TEAM",
+  "date": "2026-12-31",
+  "value": 3427942,
+  "trades": [
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-30",
+    "shares": 13400,
+    "value": 1724966
+   },
+   {
+    "name": "Michael Cannon-Brookes",
+    "role": "CEO",
+    "date": "2026-12-31",
+    "shares": 13400,
+    "value": 1702976
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 902791,
+  "ticker": "BBSI",
+  "date": "2026-12-31",
+  "value": 27420,
+  "trades": [
+   {
+    "name": "Mark Steven Finn",
+    "role": "Direktor",
+    "date": "2026-12-31",
+    "shares": 1000,
+    "value": 27420
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 926423,
+  "ticker": "MIND",
+  "date": "2026-12-31",
+  "value": 35100,
+  "trades": [
+   {
+    "name": "Peter H Blum",
+    "role": "Direktor",
+    "date": "2026-12-30",
+    "shares": 10000,
+    "value": 35100
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 2044950,
+  "ticker": "BBTX",
+  "date": "2026-12-31",
+  "value": 1862337,
+  "trades": [
+   {
+    "name": "Ra Capital Management, L.p.",
+    "role": "Direktor",
+    "date": "2026-12-31",
+    "shares": 126749,
+    "value": 1862337
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1551047,
+  "ticker": "BPRE",
+  "date": "2026-12-31",
+  "value": 2280051,
+  "trades": [
+   {
+    "name": "Ramin Kamfar",
+    "role": "Direktor",
+    "date": "2026-12-31",
+    "shares": 193000,
+    "value": 2280051
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1463913,
+  "ticker": "USAC",
+  "date": "2026-12-31",
+  "value": 28154,
+  "trades": [
+   {
+    "name": "Jack H. Brier",
+    "role": "CEO",
+    "date": "2026-12-21",
+    "shares": 28154,
+    "value": 28154
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1053691,
+  "ticker": "CRVO",
+  "date": "2026-12-31",
+  "value": 152526,
+  "trades": [
+   {
+    "name": "Sylvie Gregoire",
+    "role": "Direktor",
+    "date": "2026-11-18",
+    "shares": 100000,
+    "value": 152526
+   }
+  ]
+ },
+ {
+  "kind": "insider",
+  "cik": 1953021,
+  "ticker": "MPU",
+  "date": "2026-12-31",
+  "value": 114950,
+  "trades": [
+   {
+    "name": "Yaman Demir",
+    "role": "Direktor",
+    "date": "2026-12-30",
+    "shares": 95000,
+    "value": 114950
+   }
+  ]
+ }
+]
